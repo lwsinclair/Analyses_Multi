@@ -1,0 +1,67 @@
+                                     
+---------------------------  --------
+Number of Observations Read        15
+Number of Observations Used        15
+
+            Response Profile            
+      Probability modeled is Y='0'      
+
+Ordered Value  Y         Total Frequency
+-------------  --------  ---------------
+            1  0                       8
+            2  1                       7
+
+                                    
+------------------------------------
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: Y
+
+Criterion     Value
+---------  --------
+AIC          36.219
+-2 Log L      8.219
+SC           46.131
+
+            Analysis of Maximum Likelihood Estimates            
+
+Parameter  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------------  ---------------  ----------
+Intercept    1.9050          2.5916           0.5403      0.4623
+duration    -0.0044          0.0269           0.0264      0.8708
+poutcome4   -1.8469          6.2223           0.0881      0.7666
+month3       0.4798          4.6899           0.0105      0.9185
+month10     -1.7228          8.9032           0.0374      0.8466
+contact3    -0.3008          3.2206           0.0087      0.9256
+contact2     0.4075          2.3862           0.0292      0.8644
+month6      -0.0418          4.1311           0.0001      0.9919
+month9      -1.0088          4.2647           0.0560      0.8130
+month4      -1.0550          3.1913           0.1093      0.7409
+loan1       -0.2384          3.3984           0.0049      0.9441
+housing1     0.4991          1.8718           0.0711      0.7898
+marital1    -0.4264          2.9677           0.0206      0.8857
+poutcome2    1.3731          7.0077           0.0384      0.8447
+
+                     Odds Ratio Estimates                      
+
+Effect     Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+---------  --------------  -----------------  -----------------
+duration            0.996              0.945              1.049
+poutcome4           0.158              0.000          31211.322
+month3              1.616              0.000          15863.084
+month10             0.179              0.000        6764012.935
+contact3            0.740              0.001            408.079
+contact2            1.503              0.014            161.491
+month6              0.959              0.000           3149.462
+month9              0.365              0.000           1555.979
+month4              0.348              0.001            181.235
+loan1               0.788              0.001            615.458
+housing1            1.647              0.042             64.575
+marital1            0.653              0.002            219.220
+poutcome2           3.948              0.000        3641637.812
+

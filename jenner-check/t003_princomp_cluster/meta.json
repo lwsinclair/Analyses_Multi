@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_princomp_cluster",
+  "source_file": "Analyses Multi.sas",
+  "source_blob_sha": "be3a48cd74ec298eeb0bc850d9b531baeff4e2c5",
+  "source_commit": "6004123202ce8e8e69aa6521696538a2ac81c313",
+  "tier": "real_data",
+  "notes": "Analyse multidimensionnelle pour office de tourisme (Question 2) : PROC MEANS, PROC PRINCOMP, PROC CLUSTER (méthode Ward), PROC TREE (3 clusters), PROC FASTCLUS (k-means, 3 clusters) sur variables ressext, culture, nightlife, actext. Libname multi.Devoir2_q2 remplacé par DATALINES simulées (20 lignes)."
+}

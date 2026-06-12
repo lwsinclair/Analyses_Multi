@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_logistic_ctable",
+  "source_file": "Analyses Multi.sas",
+  "source_blob_sha": "be3a48cd74ec298eeb0bc850d9b531baeff4e2c5",
+  "source_commit": "6004123202ce8e8e69aa6521696538a2ac81c313",
+  "tier": "real_data",
+  "notes": "Validation du modèle logistique avec ctable (modèle 5 allsubset BIC, Question 1) : variables indicatrices duration, poutcome4, month*, contact*, loan1, housing1, marital1 sur jeu de validation. Libname multi.Devoir2_Q1_Valid remplacé par DATALINES simulées (15 lignes)."
+}

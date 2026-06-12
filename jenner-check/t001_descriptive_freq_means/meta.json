@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_descriptive_freq_means",
+  "source_file": "Analyses Multi.sas",
+  "source_blob_sha": "be3a48cd74ec298eeb0bc850d9b531baeff4e2c5",
+  "source_commit": "6004123202ce8e8e69aa6521696538a2ac81c313",
+  "tier": "real_data",
+  "notes": "Analyses descriptives sur données de marketing bancaire (Question 1) : PROC FREQ sur Y et croisements avec variables catégorielles (job, marital, education, etc.), PROC MEANS sur variables continues par classe Y. Libname multi.Devoir2_Q1_Train remplacé par DATALINES simulées (15 lignes)."
+}

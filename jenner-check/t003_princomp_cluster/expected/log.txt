@@ -1,0 +1,64 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA devoir_q2
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote devoir_q2 (20 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINCOMP data=devoir_q2
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=24.937307  Proportion=0.9898  Cumulative=0.9898
+NOTE:   Prin2: Eigenvalue=0.190262  Proportion=0.0076  Cumulative=0.9973
+NOTE:   Prin3: Eigenvalue=0.039741  Proportion=0.0016  Cumulative=0.9989
+NOTE:   Prin4: Eigenvalue=0.027611  Proportion=0.0011  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4
+NOTE:   ressext        -0.478099    0.045437   -0.863978    0.151325
+NOTE:   culture        -0.477069   -0.427044    0.108343   -0.760461
+NOTE:   nightlife       0.544980    0.402853   -0.389616   -0.623623
+NOTE:   actext         -0.496814    0.808256    0.300006   -0.099470
+NOTE: Number of Observations: 20
+NOTE: Analysis based on Covariance Matrix
+NOTE: ODS plot written: princomp_scree.spec.json
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: ODS plot written: princomp_patternprofile.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC CLUSTER data=devoir_q2 method=Ward
+
+NOTE: Using native Rust for hierarchical clustering
+NOTE: ODS plot written: cluster_dendrogram.spec.json
+NOTE: PROC CLUSTER ODS Graphics generated.
+NOTE: PROC CLUSTER: 20 observations, 4 variables clustered using Ward method
+NOTE: PROC TREE data=D2_Q2_tree
+
+NOTE: PROC TREE dendrogram SVG generated.
+NOTE: PROC TREE: Extracted 3 clusters using Python/scipy
+NOTE: PROC SORT data=D2_Q2_cluster
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from D2_Q2_cluster.
+NOTE: Wrote D2_Q2_cluster (20 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FASTCLUS data=devoir_q2 maxclusters=3
+
+NOTE: Using Python/scikit-learn for k-means clustering
+NOTE: PROC FASTCLUS: 20 observations, 4 variables, 3 clusters using k-means
+NOTE: PROC SORT data=D2_Q2_nonhierarchique
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from D2_Q2_nonhierarchique.
+NOTE: Wrote D2_Q2_nonhierarchique (20 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
